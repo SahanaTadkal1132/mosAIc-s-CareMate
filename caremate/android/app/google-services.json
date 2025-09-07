@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "659471237317",
+    "project_id": "caremate-43556",
+    "storage_bucket": "caremate-43556.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659471237317:android:13f4980d9a2d3fc5c170ac",
+        "android_client_info": {
+          "package_name": "com.caremate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMMlQ3Vrci_gPjqBBc7yta6yDpUhj_SZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
